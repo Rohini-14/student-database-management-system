@@ -1,0 +1,50 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<h2 style="text-align:center;">Student Records</h2>
+
+<div class="search-box">
+    <form method="get">
+        <input name="q" placeholder="Search by roll, name, batch or course">
+        
+    </form>
+</div>
+
+<div class="export-btn">
+    <a href="/export">
+    <button>Export to Excel</button>
+    
+</a>
+
+</div>
+
+<div class="table-container">
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Batch</th>
+            <th>Age</th>
+            <th>Course</th>
+        </tr>
+        {% for s in students %}
+        <tr>
+            <td>{{ s[0] }}</td>
+            <td>{{ s[1] }}</td>
+            <td>{{ s[2] }}</td>
+            <td>{{ s[3] }}</td>
+            <td>{{ s[4] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <div class="top-bar">
+    <div class="app-title">Student Database</div>
+
+    <a href="/logout"
+   class="logout-btn"
+   onclick="return confirm('Are you sure you want to logout?');">
+   Logout
+</a>
+
+</div>
+
+</div>

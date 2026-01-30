@@ -1,0 +1,30 @@
+<link rel="stylesheet" href="/static/style.css">
+
+<div class="container">
+    <h3>Delete Student</h3>
+
+
+
+    <form method="post" action="/delete"
+      onsubmit="return confirm('Are you sure you want to delete this student?');">
+
+    <label>Roll No</label>
+    <input name="roll" required>
+
+    <button class="danger">Delete Student</button>
+</form>
+
+
+       
+    </form>
+  <div class="top-bar">
+    <div class="app-title">Student Database</div>
+
+    <a href="/logout"
+   class="logout-btn"
+   onclick="return confirm('Are you sure you want to logout?');">
+   Logout
+</a>
+
+</div>
+

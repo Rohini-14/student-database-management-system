@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="admin-body">
+
+<div class="admin-container">
+    <h2>Student Database</h2>
+
+    <div class="admin-card">
+        <a href="/add_student">Add Student</a>
+    </div>
+
+    <div class="admin-card">
+        <a href="/delete_student">Delete Student</a>
+    </div>
+
+    <div class="admin-card">
+        <a href="/modify_student">Modify Student</a>
+    </div>
+    <div class="top-bar">
+    <div class="app-title">Student Database</div>
+
+  <div class="top-bar">
+    <div class="app-title">Student Database</div>
+
+    <a href="/logout"
+   class="logout-btn"
+   onclick="return confirm('Are you sure you want to logout?');">
+   Logout
+</a>
+
+</div>
+
+
+</div>
+
+</body>
+</html>
